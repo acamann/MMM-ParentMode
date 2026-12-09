@@ -1,0 +1,12 @@
+{
+  "name": "mmm-parentmode",
+  "version": "0.1.0",
+  "description": "Parent Mode calendar filtering + gesture wiring for MagicMirror²",
+  "main": "MMM-ParentMode.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acamann/MMM-ParentMode.git"
+  },
+  "keywords": ["MagicMirror", "MagicMirror²", "module", "parent mode"]
+}

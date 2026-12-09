@@ -1,0 +1,7 @@
+/* MMM-ParentMode renders nothing itself; it only relays state.
+   Remove any dock spacing MagicMirror would otherwise reserve. */
+.region.top.right .container > .module.MMM-ParentMode {
+  display: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
